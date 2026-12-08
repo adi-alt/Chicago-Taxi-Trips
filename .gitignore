@@ -1,0 +1,10 @@
+# Chicago taxi datasets
+/chicago_taxi/
+/data/chicago_taxi/
+chicago_taxi*.csv
+chicago_taxi*.parquet
+taxi_trips*.csv
+taxi_trips*.parquet
+
+# ZIP archives
+*.zip
